@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Моя форма</title>
+</head>
+<body background="salak123.png" bgproperties="fixed">
+
+<form style="width:550px; margin:auto; padding:20px; background:rgba(200,200,200,0.85); border:1px solid gray;">
+
+    <h2 align="center">Анкета студента</h2>
+
+    <table border="0" width="100%">
+        <tr><td width="40%">1. Фамилия *</td>
+            <td><input type="text" name="fam" size="30"></td>
+        </tr>
+
+        <tr><td>2. Имя, отчество *</td>
+            <td><input type="text" name="imya" size="30"></td>
+        </tr>
+
+        <tr><td>3. Пароль</td>
+            <td><input type="password" name="par" size="30"></td>
+        </tr>
+
+        <tr><td>4. О себе (текстовая область)</td>
+            <td><textarea name="bio" rows="4" cols="35"></textarea></td>
+        </tr>
+
+        <tr><td>5. Любимый день недели</td>
+            <td>
+                <select name="week">
+                    <option>Понедельник</option>
+                    <option>Вторник</option>
+                    <option>Среда</option>
+                    <option>Четверг</option>
+                    <option>Пятница</option>
+                </select>
+              </td>
+        </tr>
+
+        <tr><td>6. Навыки (множественный выбор)</td>
+            <td>
+                <select name="skills" size="4" multiple>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                    <option>PHP</option>
+                    <option>Perl</option>
+                    <option>XML</option>
+                    <option>FLASH</option>
+                </select>
+                </td>
+        </tr>
+
+        <tr><td>7. Интересы (флажки)</td>
+            <td>
+                <input type="checkbox" name="interest" value="1"> Музыка<br>
+                <input type="checkbox" name="interest" value="2"> Спорт<br>
+                <input type="checkbox" name="interest" value="3"> Книги<br>
+                <input type="checkbox" name="interest" value="4"> IT
+                </td>
+        </tr>
+
+        <tr><td>8. Пол (радиокнопки)</td>
+            <td>
+                <input type="radio" name="gender" value="m"> Мужской
+                <input type="radio" name="gender" value="f"> Женский
+                </td>
+        </tr>
+
+        <tr><td>9. Прикрепить файл</td>
+            <td><input type="file" name="file" size="30"></td>
+        </tr>
+
+        <tr><td colspan="2" align="center">
+                <input type="submit" value="Отправить данные">
+                <input type="reset" value="Сбросить ввод">
+                <button type="button" onclick="alert('Привет!')">Нажми</button>
+                </td>
+        </tr>
+
+        <tr><td colspan="2" align="center">
+                <font size="2">* — обязательные поля</font>
+                </td>
+        </tr>
+    </table>
+
+    <input type="hidden" name="secret" value="скрытое_поле">
+
+</form>
+
+</body>
+</html>
